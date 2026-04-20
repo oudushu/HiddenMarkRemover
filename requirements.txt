@@ -1,0 +1,7 @@
+Pillow
+numpy
+scipy
+opencv-python
+matplotlib
+PyWavelets
+blind-watermark
